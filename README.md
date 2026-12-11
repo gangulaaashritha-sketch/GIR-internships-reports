@@ -132,7 +132,7 @@ its data centers.</span>
 </span></span><span lang="EN">An Availability Zone is a data centers
 within an AWS Region.</span>
 
-<span lang="EN"><img src="./ccbad32e22db6d0c04d874b1d889597fcdeff25e.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image001.png"
 id="image13.png" width="331" height="231" /></span>
 
 **<span lang="EN">AWS KEY PAIRS:</span>**
@@ -180,7 +180,7 @@ choose Ubuntu operating system</span>
 
 <span lang="EN"> </span>
 
-<span lang="EN"><img src="./21ffb14d071e3bc73cb4bf7eae9dbfe854af0018.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image002.png"
 id="image21.png" width="395" height="250" /></span>
 
 <span lang="EN"> </span>
@@ -193,7 +193,7 @@ login</span>
 
 <span lang="EN"> </span>
 
-<span lang="EN"><img src="./81882a7b519c3719f2ea9c69bbbb9d75b1b28f7d.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image003.png"
 id="image10.png" width="401" height="251" /></span>
 
 <span lang="EN"> </span>
@@ -205,7 +205,7 @@ and give config storage and launch instance</span>
 
 <span lang="EN"> </span>
 
-<span lang="EN"><img src="./f433784f0749c10cc18145ebb732dc4ac2bb43ea.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image004.png"
 id="image11.png" width="624" height="207" /></span>
 
 <span lang="EN"> </span>
@@ -213,14 +213,14 @@ id="image11.png" width="624" height="207" /></span>
 **<span lang="EN">Step5:</span>**<span lang="EN"> Instance is created
 and wait for checks to pass ,then connect</span>
 
-<span lang="EN"><img src="./3c7b7d4b581a95df0d23ebaf0eb72d8433e0ce75.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image005.png"
 id="image14.png" width="624" height="151" /></span>
 
 <span lang="EN"> </span>
 
 **<span lang="EN">CONNECTION WITH INSTANCE: </span>**
 
-<span lang="EN"><img src="./0877011f1635c5c55323a94c10868265cb927fed.png"
+<span lang="EN"><img src="./Day1%20GIR_files/image006.png"
 id="image6.png" width="563" height="252" /></span>
 
 <span lang="EN"> </span>
