@@ -105,7 +105,7 @@ Open **EC2**, click **Instances**, and select **Launch instance**.
 
 ![Linux commands and permissions example](./DAY2_files/image014.png)
 
-## Linux File Permissions
+## Linux File Permissions 
 
 - `rwx`: These permissions refer to users.
 - `r_x`: These permissions refer to group.
