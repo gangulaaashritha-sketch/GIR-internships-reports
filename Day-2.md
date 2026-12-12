@@ -79,7 +79,7 @@
 
 ![Linux permissions example](./Day-2%20GIR_files/image009.jpg)
 
-## Linux File Permissions for USERS,GROUP & OTHERS
+## Linux File Permissions for USERS,GROUP & OTHERS respectively
 
 The permission notation shown in the report:
 
