@@ -1,0 +1,369 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+p
+	{margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+code
+	{font-family:"Courier New";}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b>Name:</b> Gangula Aashritha</p>
+
+<p class=MsoNormal><b>Student Id:</b> STU-00039</p>
+
+<p class=MsoNormal><b>DAY-11 </b></p>
+
+<p class=MsoNormal><b>DOCKERFILE</b></p>
+
+<p class=MsoNormal>A <b>Dockerfile</b> is a text file that contains a set of
+instructions used to build a Docker image.</p>
+
+<p class=MsoNormal><b>Why do we use a Dockerfile?</b></p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>To automate the process of creating Docker images.</li>
+ <li class=MsoNormal>To specify the application environment.</li>
+ <li class=MsoNormal>To install required dependencies.</li>
+ <li class=MsoNormal>To copy application files into the image.</li>
+ <li class=MsoNormal>To define how the application should start.</li>
+</ul>
+
+<p class=MsoNormal>Differences between docker image and docker container</p>
+
+<p class=MsoNormal>Docker image:</p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>It contains application code, dependencies and configuration.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>It is not running.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>It is created using a Dockerfile.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Images are managed using docker images.</p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Deleted using docker rmi.</p>
+
+<p class=MsoNormal>Docker container:</p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>It provides an environment to run the application.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>It can be running, stopped or paused.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Containers are managed using docker ps.</p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Deleted using docker rm.</p>
+
+<p class=MsoNormal><b>Manually deploy the application on Ec2 instance</b></p>
+
+<p class=MsoNormal>Step1: connect with Ec2 instance</p>
+
+<p class=MsoNormal><img width=602 height=129 src="Day11_files/image001.png"></p>
+
+<p class=MsoNormal><img width=413 height=212 src="Day11_files/image002.png"></p>
+
+<p class=MsoNormal>Step2: Navigate into the worshop-app</p>
+
+<p class=MsoNormal><img width=527 height=114 src="Day11_files/image003.png"></p>
+
+<p class=MsoNormal><img width=601 height=38 src="Day11_files/image004.png"></p>
+
+<p class=MsoNormal>Step3: Rename and inspect dockerfile versions</p>
+
+<p class=MsoNormal>mv dockerfile dockerfile-org </p>
+
+<p class=MsoNormal><img width=601 height=57 src="Day11_files/image005.png"></p>
+
+<p class=MsoNormal>Step4: write the dockerfile</p>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>First go to dockerhub.com and search for Maven</p>
+
+<p class=MsoListParagraphCxSpMiddle><img width=602 height=273
+src="Day11_files/image006.png"></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Select Maven Docker official image and click on docker official
+image</p>
+
+<p class=MsoListParagraphCxSpMiddle><img width=601 height=222
+src="Day11_files/image007.png"></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>This will open and scroll to find java version 25 alpine</p>
+
+<p class=MsoListParagraphCxSpMiddle><img width=602 height=444
+src="Day11_files/image008.png"></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>copy this selection and save in word document or notes</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Add maven before that tag </p>
+
+<p class=MsoListParagraphCxSpLast>FROM
+maven:4.0.0-rc-7-eclipse-temurin-25-alpine</p>
+
+<p class=MsoNormal>The Dockerfile contained the following instructions:</p>
+
+<p class=MsoListParagraphCxSpFirst>FROM
+maven:4.0.0-rc-7-eclipse-temurin-25-alpine</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>LABEL maintainer=&quot;Aashritha&quot;</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>WORKDIR /App</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>COPY . .</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>RUN mvn clean package</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>RUN cp target/workshop-app.jar /App</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpMiddle>EXPOSE 8081</p>
+
+<p class=MsoListParagraphCxSpMiddle>&nbsp;</p>
+
+<p class=MsoListParagraphCxSpLast>ENTRYPOINT [&quot;java&quot;,
+&quot;-jar&quot;, &quot;workshop-app.jar&quot;]</p>
+
+<p class=MsoNormal>Explanation of every command in dockerfile:</p>
+
+<p class=MsoListParagraph style='text-indent:-18.0pt'>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>FROM</p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal> Selects the base image for the build.</li>
+ <li class=MsoNormal>This image provides Maven and a Java 25 environment.</li>
+ <li class=MsoNormal>Docker uses this image as the starting point for the
+     custom image.</li>
+</ul>
+
+<p class=MsoListParagraph style='text-indent:-18.0pt'>2.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span>LABEL</p>
+
+<p style='margin-left:36.0pt'>Adds metadata to the Docker image.</p>
+
+<p style='margin-left:36.0pt'>Specifies the maintainer's name as Aashritha.</p>
+
+<p style='margin-left:36.0pt'>Helps identify who maintains the image.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>3.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span>WORKDIR</p>
+
+<p style='margin-left:36.0pt'>Sets <code><span style='font-size:10.0pt'>/App</span></code>
+as the working directory inside the container.</p>
+
+<p style='margin-left:36.0pt'>All subsequent commands execute relative to this
+directory.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>4.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span>COPY</p>
+
+<p style='margin-left:36.0pt'>Copies all files and folders from the project
+directory on your laptop into the <code><span style='font-size:10.0pt'>/App</span></code>
+directory inside the image.</p>
+
+<p style='margin-left:36.0pt'>Makes application files available during the
+build.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>5.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span> RUN</p>
+
+<p style='margin-left:36.0pt'>run mvn clean package</p>
+
+<p style='margin-left:36.0pt'>Executes the Maven build command.</p>
+
+<p style='margin-left:36.0pt'><code><span style='font-size:10.0pt'>clean</span></code>
+removes previous build files.</p>
+
+<p style='margin-left:36.0pt'><code><span style='font-size:10.0pt'>package</span></code>
+compiles the source code, runs applicable tests and creates a JAR file.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>6.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span>RUN</p>
+
+<p style='margin-left:36.0pt'>RUN cp target/workshop-app.jar /App</p>
+
+<p style='margin-left:36.0pt'>Copies the generated JAR file from the target
+folder.</p>
+
+<p style='margin-left:36.0pt'>Places it in the <code><span style='font-size:
+10.0pt'>/App</span></code> directory.</p>
+
+<p style='margin-left:36.0pt'>Makes it available for execution.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>7.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span>EXPOSE</p>
+
+<p style='margin-left:36.0pt'>Specifies port 8081 as the application's intended
+listening port.</p>
+
+<p style='margin-left:36.0pt'>Documents the port used by the application.</p>
+
+<p style='margin-left:36.0pt'>Does not automatically publish the port to your
+laptop.</p>
+
+<p style='margin-left:36.0pt;text-indent:-18.0pt'>8.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;
+</span>ENTRYPOINT</p>
+
+<p style='margin-left:36.0pt'>Defines the command executed when the container
+starts.</p>
+
+<p style='margin-left:36.0pt'>Runs the Java application using the generated JAR
+file.</p>
+
+<p style='margin-left:36.0pt'>Keeps the application running inside the
+container.</p>
+
+<p style='margin-left:36.0pt'><img width=602 height=284
+src="Day11_files/image009.png"></p>
+
+<p style='margin-left:36.0pt'><img width=601 height=229 id="Picture 1"
+src="Day11_files/image010.png"></p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p style='margin-left:36.0pt'>&nbsp;</p>
+
+<p class=MsoListParagraph>&nbsp;</p>
+
+<p class=MsoNormal style='margin-left:18.0pt'>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
