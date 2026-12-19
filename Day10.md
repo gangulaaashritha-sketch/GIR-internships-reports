@@ -86,7 +86,7 @@ docker -v
 
 This command displays the installed Docker version.
 
-![Checking Docker version](images/image001.png)
+![Checking Docker version](Day10_files/image001.png)
 
 ### Step 3: Install Docker
 
@@ -100,7 +100,7 @@ sudo apt install docker.io -y
 - `docker.io` – Docker package available in Ubuntu repositories.
 - `-y` – Automatically confirms the installation.
 
-![Installing Docker](images/image002.png)
+![Installing Docker](Day10_files/image002.png)
 
 ### Step 4: Test Docker
 
@@ -110,7 +110,7 @@ Run the following command:
 docker run hello-world
 ```
 
-![Running hello-world container](images/image003.png)
+![Running hello-world container](Day10_files/image003.png)
 
 ### Step 5: Add the Ubuntu user to the Docker group
 
@@ -128,7 +128,7 @@ This adds the `ubuntu` user to the Docker group so that the user can execute Doc
 - `docker` – Docker group.
 - `ubuntu` – Username.
 
-![Adding user to Docker group](images/image004.png)
+![Adding user to Docker group](Day10_files/image004.png)
 
 ### Step 6: Build a Docker image
 
@@ -138,9 +138,9 @@ Build a Docker image from the Dockerfile and give it a name and tag.
 docker build -t workshop-app:v3 .
 ```
 
-![Building Docker image](images/image005.png)
+![Building Docker image](Day10_files/image005.png)
 
-![Docker build output](images/image006.png)
+![Docker build output](Day10_files/image006.png)
 
 ### Step 7: Verify Docker images
 
@@ -148,13 +148,13 @@ docker build -t workshop-app:v3 .
 docker images
 ```
 
-![Listing Docker images](images/image007.png)
+![Listing Docker images](Day10_files/image007.png)
 
 ### Step 8: Build and run the container
 
 Run the image as a container.
 
-![Running the Docker container](images/image008.png)
+![Running the Docker container](Day10_files/image008.png)
 
 ### Step 9: Check all containers
 
@@ -164,7 +164,7 @@ docker ps -a
 
 This command lists all containers, including stopped containers.
 
-![Listing all containers](images/image009.png)
+![Listing all containers](Day10_files/image009.png)
 
 ### Step 10: Port Mapping
 
@@ -176,17 +176,17 @@ The Spring Boot application is running on **port 8081 inside the container**. Yo
 docker run -d --name workshop-container -p 8081:8081 workshop-app:v3
 ```
 
-![Docker port mapping command](images/image010.png)
+![Docker port mapping command](Day10_files/image010.png)
 
 ### Step 11: Check running containers
 
-![Checking running containers](images/image011.png)
+![Checking running containers](Day10_files/image011.png)
 
 ### Step 12: Open the application in the browser
 
 Open the application using the host machine's IP address and mapped port.
 
-![Application running in browser](images/image012.png)
+![Application running in browser](Day10_files/image012.png)
 
 ## 8. Deleting a Docker Image
 
@@ -196,6 +196,6 @@ Use the following command to remove the image:
 docker rmi workshop-app:v3
 ```
 
-![Deleting Docker image](images/image013.png)
+![Deleting Docker image](Day10_files/image013.png)
 
-![Docker image deletion output](images/image014.png)
+![Docker image deletion output](Day10_files/image014.png)
