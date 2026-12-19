@@ -1,14 +1,15 @@
 # Docker Fundamentals and Docker Run
 
 **Name:** Gangula Aashritha  
-**Student ID:** STU-00039  
-**Day:** 10
+**Student ID:** STU-00039
+
+## DAY-10
 
 ## 1. Container
 
 A container is a lightweight, standalone, executable software package.
 
-**Executable software package:** It packs application code into executable code.
+**Executable software package:** It packages application code into executable form.
 
 ## 2. Docker
 
@@ -21,30 +22,29 @@ Docker is used to package applications into containers.
 ### Docker
 - It is a software tool that manages containers.
 - Containers are platform independent.
-- It is OS-level virtualization.
+- It is a form of OS-level virtualization.
 
 ### Virtual Machine
 - Each virtual machine has dedicated IP resources.
-- There is no separate OS.
-- It has a guest OS.
+- It has a guest operating system.
 - It uses shared resources.
 
 ## 4. Docker Image
 
-A Docker image is an executable file that is ready to run.
+A Docker image is an executable file/package that is ready to run. It is a read-only template used to create containers.
 
 ## 5. Docker Architecture
 
-Docker architecture is a client-server architecture that allows developers to build, run, and manage applications inside containers.
+Docker follows a **client-server architecture** that allows developers to build, run, and manage applications inside containers.
 
 Docker mainly consists of three components:
 
-### 1. Docker Client
+### 5.1 Docker Client
 - It is the interface through which users interact with Docker.
 - Users execute Docker commands through the terminal.
-- It communicates with the Docker Daemon using REST API.
+- It communicates with the Docker Daemon using the REST API.
 
-Examples of Docker commands:
+Common Docker commands:
 ```bash
 docker build
 docker pull
@@ -52,7 +52,7 @@ docker run
 docker ps
 ```
 
-### 2. Docker Host (Docker Daemon)
+### 5.2 Docker Host (Docker Daemon)
 
 - **Docker Daemon (`dockerd`):** Responsible for managing Docker images, containers, networks, and volumes.
 - **Docker Images:** Read-only templates used to create containers.
@@ -60,66 +60,59 @@ docker ps
 - **Docker Networks:** Allow containers to communicate with each other.
 - **Docker Volumes:** Used to store persistent data.
 
-### 3. Docker Registry (Docker Hub)
+### 5.3 Docker Registry (Docker Hub)
 - A registry is used to store and distribute Docker images.
 - Developers can download images and upload their own images.
 - Docker Hub is a popular public Docker registry.
 
 ## 6. Life Cycle of Docker
 
-**Step 1: Write Dockerfile**
-
-The developer creates a Dockerfile containing instructions to build the application image.
-
-**Step 2: Build Docker Image**
-
-Build an image using the Dockerfile. This image is not live.
-
-**Step 3: Check Docker Image**
-
-Verify whether the image is created successfully. Run the image to make it live.
-
-**Step 4: Create Container**
-
-Create a container using the Docker image.
+1. **Write Dockerfile:** The developer creates a Dockerfile containing instructions to build the application image.
+2. **Build Docker Image:** Build an image using the Dockerfile. This image is not running yet.
+3. **Check Docker Image:** Verify whether the image was created successfully.
+4. **Create Container:** Create and run a container using the Docker image.
 
 ## 7. Installing Docker
 
-**Step 1:** Connect to your EC2 instance.
+### Step 1: Connect to your EC2 instance
 
-**Step 2:** Check whether Docker is already installed.
+Connect to your EC2 instance.
+
+### Step 2: Check whether Docker is already installed
 
 ```bash
 docker -v
 ```
 
-This command gives the version of the already installed Docker.
+This command displays the installed Docker version.
 
-![Check Docker version](./images/image001.png)
+![Checking Docker version](images/image001.png)
 
-**Step 3:** Install Docker.
+### Step 3: Install Docker
 
 ```bash
 sudo apt install docker.io -y
 ```
 
-Explanation:
+**Command explanation:**
 - `sudo` – Runs the command with administrator privileges.
 - `apt install` – Installs a package.
 - `docker.io` – Docker package available in Ubuntu repositories.
-- `-y` – Automatically confirms installation.
+- `-y` – Automatically confirms the installation.
 
-![Install Docker](./images/image002.png)
+![Installing Docker](images/image002.png)
 
-**Step 4:** Test Docker.
+### Step 4: Test Docker
+
+Run the following command:
 
 ```bash
 docker run hello-world
 ```
 
-![Test Docker](./images/image003.png)
+![Running hello-world container](images/image003.png)
 
-**Step 5:** Add the Ubuntu user to the Docker group.
+### Step 5: Add the Ubuntu user to the Docker group
 
 ```bash
 sudo usermod -aG docker ubuntu
@@ -127,7 +120,7 @@ sudo usermod -aG docker ubuntu
 
 This adds the `ubuntu` user to the Docker group so that the user can execute Docker commands without typing `sudo`.
 
-Explanation:
+**Command explanation:**
 - `sudo` – Runs with administrator privileges.
 - `usermod` – Modifies an existing user account.
 - `-a` – Adds the user to an additional group.
@@ -135,99 +128,74 @@ Explanation:
 - `docker` – Docker group.
 - `ubuntu` – Username.
 
-![Add user to Docker group](./images/image004.png)
+![Adding user to Docker group](images/image004.png)
 
-## 8. Building a Docker Image
+### Step 6: Build a Docker image
 
-**Step 6:** Build a Docker image from a Dockerfile and give it a name and tag.
+Build a Docker image from the Dockerfile and give it a name and tag.
 
 ```bash
 docker build -t workshop-app:v3 .
 ```
 
-![Build Docker image](./images/image005.png)
+![Building Docker image](images/image005.png)
 
-![Docker image build output](./images/image006.png)
+![Docker build output](images/image006.png)
 
-**Step 7:** Verify the images.
+### Step 7: Verify Docker images
 
 ```bash
 docker images
 ```
 
-![List Docker images](./images/image007.png)
+![Listing Docker images](images/image007.png)
 
-## 9. Creating and Checking a Container
+### Step 8: Build and run the container
 
-**Step 8:** Create and run a container using the Docker image.
+Run the image as a container.
 
-![Create container](./images/image008.png)
+![Running the Docker container](images/image008.png)
 
-**Step 9:** Check all containers.
+### Step 9: Check all containers
 
 ```bash
 docker ps -a
 ```
 
-![List all containers](./images/image009.png)
+This command lists all containers, including stopped containers.
 
-## 10. Port Mapping
+![Listing all containers](images/image009.png)
 
-Port mapping is used to connect a port on your host machine (Ubuntu) to a port inside the Docker container.
+### Step 10: Port Mapping
 
-Your Spring Boot application is running on **port 8081 inside the container**.
+**Port mapping** is used to connect a port on the host machine (Ubuntu) to a port inside the Docker container.
 
-Your browser accesses applications through your host machine. Port mapping creates a connection between them.
-
-Run the following command:
+The Spring Boot application is running on **port 8081 inside the container**. Your browser accesses applications through the host machine. Port mapping creates a connection between them.
 
 ```bash
 docker run -d --name workshop-container -p 8081:8081 workshop-app:v3
 ```
 
-![Run container with port mapping](./images/image010.png)
+![Docker port mapping command](images/image010.png)
 
-## 11. Check Running Containers
+### Step 11: Check running containers
 
-Check the running containers:
+![Checking running containers](images/image011.png)
 
-```bash
-docker ps
-```
+### Step 12: Open the application in the browser
 
-![Check running containers](./images/image011.png)
+Open the application using the host machine's IP address and mapped port.
 
-## 12. Open the Application in a Browser
+![Application running in browser](images/image012.png)
 
-Open the application in your browser using the host address and mapped port.
+## 8. Deleting a Docker Image
 
-![Application in browser](./images/image012.png)
-
-## 13. Deleting a Docker Image
-
-To delete an image, first stop and remove any container that is using it. Then remove the image.
+Use the following command to remove the image:
 
 ```bash
 docker rmi workshop-app:v3
 ```
 
-![Delete Docker image](./images/image013.png)
+![Deleting Docker image](images/image013.png)
 
-![Docker image deletion output](./images/image014.png)
-
----
-
-## Summary of Docker Commands
-
-| Command | Purpose |
-|---|---|
-| `docker -v` | Check Docker version |
-| `sudo apt install docker.io -y` | Install Docker |
-| `docker run hello-world` | Test Docker installation |
-| `sudo usermod -aG docker ubuntu` | Add the Ubuntu user to the Docker group |
-| `docker build -t workshop-app:v3 .` | Build a Docker image |
-| `docker images` | List Docker images |
-| `docker ps -a` | List all containers |
-| `docker ps` | List running containers |
-| `docker run -d --name workshop-container -p 8081:8081 workshop-app:v3` | Run a container with port mapping |
-| `docker rmi workshop-app:v3` | Remove a Docker image |
+![Docker image deletion output](images/image014.png)
