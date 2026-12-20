@@ -1,0 +1,136 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b>Name:</b> Gangula Aashritha</p>
+
+<p class=MsoNormal><b>Student Id:</b> STU-00039</p>
+
+<p class=MsoNormal><b>DAY-12</b></p>
+
+<p class=MsoNormal>Step1: connect with Ec2 instance and check docker images</p>
+
+<p class=MsoNormal>docker images</p>
+
+<p class=MsoNormal><img width=602 height=120 src="Day12_files/image001.png"> </p>
+
+<p class=MsoNormal>Step2: login using your dockerhub username</p>
+
+<p class=MsoNormal>docker login -u &lt;username&gt; </p>
+
+<p class=MsoNormal><img width=602 height=177 src="Day12_files/image002.png"></p>
+
+<p class=MsoNormal>Step3: tag the image</p>
+
+<p class=MsoNormal>docker tag &lt;image&gt;&lt;username/workshop:tag&gt; </p>
+
+<p class=MsoNormal><img width=602 height=119 src="Day12_files/image003.png"></p>
+
+<p class=MsoNormal>Step4: pushing image into the dockerhub</p>
+
+<p class=MsoNormal>docker push &lt;username/workshop-app:tag&gt;</p>
+
+<p class=MsoNormal><img width=601 height=134 src="Day12_files/image004.png"></p>
+
+<p class=MsoNormal>Step5: open dockerhub and check for the docker image</p>
+
+<p class=MsoNormal><img width=601 height=187 src="Day12_files/image005.png"></p>
+
+<p class=MsoNormal>Step6: deleting docker images</p>
+
+<p class=MsoNormal>docker rmi &lt;username/workshop-app:tag&gt; </p>
+
+<p class=MsoNormal><img width=602 height=127 src="Day12_files/image006.png"></p>
+
+<p class=MsoNormal>Step7: check for the docker images</p>
+
+<p class=MsoNormal><img width=602 height=97 id="Picture 1"
+src="Day12_files/image007.png"></p>
+
+<p class=MsoNormal>Docker commands:</p>
+
+<p class=MsoNormal>sudo apt install docker.io -y: to install docker</p>
+
+<p class=MsoNormal>sudo usermod -aG docker ubuntu : to add sudo to ubuntu</p>
+
+<p class=MsoNormal>dockerbuild -t &lt;image-name&gt;</p>
+
+<p class=MsoNormal>docker run -d -p out:in &lt;image-name&gt;</p>
+
+<p class=MsoNormal>docker images</p>
+
+<p class=MsoNormal>docker ps -a : list of all containers</p>
+
+<p class=MsoNormal>docker logs &lt;container-id&gt;</p>
+
+<p class=MsoNormal>docker stop &lt;container-id&gt;</p>
+
+<p class=MsoNormal>docker start &lt;container-id&gt;</p>
+
+<p class=MsoNormal>docker rm &lt;cont-id&gt;</p>
+
+<p class=MsoNormal>docker rmi &lt;image-name&gt;</p>
+
+<p class=MsoNormal>docker exec -it &lt;cont-id&gt;</p>
+
+<p class=MsoNormal>docker rm $(docker.ps -aq)</p>
+
+<p class=MsoNormal>docker rmi $(docker.images)</p>
+
+<p class=MsoNormal>docker login -u username</p>
+
+<p class=MsoNormal> docker tag &lt;image-name:tag&gt; &lt;user/image:tag&gt;</p>
+
+<p class=MsoNormal>docker push &lt;username/image:tag&gt;</p>
+
+<p class=MsoNormal>docker rmi &lt;username/image:tag&gt;</p>
+
+<p class=MsoNormal>docker pull &lt;username/image:tag&gt;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
