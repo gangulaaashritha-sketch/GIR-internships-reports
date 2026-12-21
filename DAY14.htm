@@ -1,0 +1,221 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b>Name:</b> Gangula Aashritha</p>
+
+<p class=MsoNormal><b>Student Id:</b> STU-00039</p>
+
+<p class=MsoNormal><b>DAY-14 </b></p>
+
+<p class=MsoNormal><b>NAT GATEWAY</b></p>
+
+<p class=MsoNormal>VPC: It is a logically isolated virtual network in AWS where
+you can launch and manage AWS resources such as EC2 instances, databases, and
+other services.</p>
+
+<p class=MsoNormal>SUBNET:</p>
+
+<p class=MsoNormal>A <b>Subnet</b> is a smaller division of a VPC network.</p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>It divides a VPC into smaller networks.</li>
+ <li class=MsoNormal>Each subnet belongs to one Availability Zone.</li>
+ <li class=MsoNormal>Subnets can be public or private.</li>
+</ul>
+
+<p class=MsoNormal>ROUTE TABLE:</p>
+
+<p class=MsoNormal>A <b>Route Table</b> is a set of rules that determines where
+network traffic from a subnet should go.</p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>It controls the direction of network traffic.</li>
+ <li class=MsoNormal>It contains destination IP ranges and targets.</li>
+ <li class=MsoNormal>Each subnet must be associated with a route table.</li>
+</ul>
+
+<p class=MsoNormal>INTERNET GATEWAY: </p>
+
+<p class=MsoNormal>An <b>Internet Gateway</b> is a VPC component that allows
+communication between resources in a VPC and the internet.</p>
+
+<p class=MsoNormal>NAT GATEWAY:</p>
+
+<p class=MsoNormal>A <b>NAT Gateway</b> allows resources in a private subnet to
+access the internet without allowing the internet to directly initiate
+connections to those resources.</p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>It is generally created in a public subnet.</li>
+ <li class=MsoNormal>It uses an Elastic IP for public internet connectivity.</li>
+ <li class=MsoNormal>It allows outbound internet access from private subnets.</li>
+ <li class=MsoNormal>It prevents unsolicited inbound internet connections to
+     private instances.</li>
+</ul>
+
+<p class=MsoNormal>ELASTIC IP:</p>
+
+<p class=MsoNormal>An <b>Elastic IP</b> is a static public IPv4 address
+provided by AWS that you can allocate to your AWS account.</p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>It can be associated with supported AWS resources.</li>
+ <li class=MsoNormal>It is commonly used with NAT Gateways.</li>
+</ul>
+
+<p class=MsoNormal>STEPS:</p>
+
+<p class=MsoNormal>Step1: open aws console and click on vpc</p>
+
+<p class=MsoNormal><img width=601 height=258 src="DAY14_files/image001.png"></p>
+
+<p class=MsoNormal>Step2: create a vpc</p>
+
+<p class=MsoNormal><img width=601 height=198 src="DAY14_files/image002.png"></p>
+
+<p class=MsoNormal>Give the name of vpc and give ipv4 cidr ip</p>
+
+<p class=MsoNormal><img width=602 height=176 src="DAY14_files/image003.png"></p>
+
+<p class=MsoNormal>Step3: keep the remaining settings as it is and create vpc</p>
+
+<p class=MsoNormal><img width=601 height=166 src="DAY14_files/image004.png"></p>
+
+<p class=MsoNormal>Step4: create a internet gateway and select the available nat
+vpc and attach</p>
+
+<p class=MsoNormal><img width=602 height=263 src="DAY14_files/image005.png"></p>
+
+<p class=MsoNormal>Step5: create two subnets</p>
+
+<p class=MsoNormal>Public subnet</p>
+
+<p class=MsoNormal>Select availability zone and give the ip address in CIDR</p>
+
+<p class=MsoNormal><img width=602 height=191 src="DAY14_files/image006.png"></p>
+
+<p class=MsoNormal>Private subnet</p>
+
+<p class=MsoNormal><img width=602 height=216 src="DAY14_files/image007.png"></p>
+
+<p class=MsoNormal>Step6: create route tables</p>
+
+<p class=MsoNormal>Public route table</p>
+
+<p class=MsoNormal>Give the name and select the vpc</p>
+
+<p class=MsoNormal><img width=602 height=195 src="DAY14_files/image008.png"></p>
+
+<p class=MsoNormal>Private route table</p>
+
+<p class=MsoNormal><img width=603 height=195 src="DAY14_files/image009.png"></p>
+
+<p class=MsoNormal>Step7: create NAT gateway</p>
+
+<p class=MsoNormal><img width=602 height=242 src="DAY14_files/image010.png"></p>
+
+<p class=MsoNormal>Create the elastic ip and create nat gateway</p>
+
+<p class=MsoNormal><img width=601 height=233 src="DAY14_files/image011.png"></p>
+
+<p class=MsoNormal>Step8: in routetables </p>
+
+<p class=MsoNormal>Click on subnet associations in private route table</p>
+
+<p class=MsoNormal><img width=601 height=240 src="DAY14_files/image012.png"></p>
+
+<p class=MsoNormal>Select NAT gateway and save changes</p>
+
+<p class=MsoNormal><img width=602 height=198 src="DAY14_files/image013.png"></p>
+
+<p class=MsoNormal>Click on subnet associations in public route table and select
+internet gateway and save changes</p>
+
+<p class=MsoNormal><img width=602 height=185 src="DAY14_files/image014.png"></p>
+
+<p class=MsoNormal>Step9: create two instances on is public and another is
+private </p>
+
+<p class=MsoNormal>Connect the public instance  and check whether it can access
+internet or not </p>
+
+<p class=MsoNormal><img width=602 height=174 src="DAY14_files/image015.png"></p>
+
+<p class=MsoNormal>Copy the .pem key in note pad</p>
+
+<p class=MsoNormal><img width=602 height=226 src="DAY14_files/image016.png"></p>
+
+<p class=MsoNormal><img width=602 height=99 src="DAY14_files/image017.png"></p>
+
+<p class=MsoNormal>Now connect the private instance in same terminal and you
+will be able to see the different ip addresses after connecting</p>
+
+<p class=MsoNormal><img width=601 height=323 id="Picture 1"
+src="DAY14_files/image018.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
