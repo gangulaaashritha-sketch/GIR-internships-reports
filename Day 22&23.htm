@@ -1,0 +1,388 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:115%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b>Name: </b>Gangula Aashritha</p>
+
+<p class=MsoNormal><b>Student Id:</b> STU-00039</p>
+
+<p class=MsoNormal><b>DAY-22&amp;23</b></p>
+
+<p class=MsoNormal><b>JENKINS NODE AND DOCKER PUSH</b></p>
+
+<p class=MsoNormal>Elastic ip: </p>
+
+<p class=MsoNormal>It is a static public IPv4 address provided by AWS that you
+can allocate to your EC2 instance.</p>
+
+<p class=MsoNormal>It remains the same even when you stop and start your EC2
+instance, as long as the address remains allocated and associated with your
+account.</p>
+
+<p class=MsoNormal>In aws console , on the left side under network security
+search for elastic ip and click on it</p>
+
+<p class=MsoNormal><img width=601 height=281
+src="Day%2022&amp;23_files/image001.png"></p>
+
+<p class=MsoNormal>Click on allocate ip address</p>
+
+<p class=MsoNormal><img width=603 height=257
+src="Day%2022&amp;23_files/image002.png"></p>
+
+<p class=MsoNormal>Give the region and click on allocate</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image003.png"></p>
+
+<p class=MsoNormal>Select the ip address and click on associate ip address</p>
+
+<p class=MsoNormal><img width=602 height=277
+src="Day%2022&amp;23_files/image004.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Give the resource type as instance and select the instance
+and click on allocate</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image005.png"></p>
+
+<p class=MsoNormal>Refresh the instance and you will be able to see the
+permanent ipv4 address</p>
+
+<p class=MsoNormal><img width=601 height=274
+src="Day%2022&amp;23_files/image006.png"></p>
+
+<p class=MsoNormal><b>DOCKER PUSH IN JENKINS</b></p>
+
+<p class=MsoNormal>Step1: check whether the Jenkins are active are not </p>
+
+<p class=MsoNormal>sudo systemctl status Jenkins</p>
+
+<p class=MsoNormal><img width=602 height=292
+src="Day%2022&amp;23_files/image007.png"></p>
+
+<p class=MsoNormal>Step2: check for docker images and container, if present
+delete them</p>
+
+<p class=MsoNormal><img width=603 height=203
+src="Day%2022&amp;23_files/image008.png"></p>
+
+<p class=MsoNormal>Step3: add a new stage in the pipeline script</p>
+
+<p class=MsoNormal>Docker rmi -f workshop-app : this command is used to delete
+the image before building it again</p>
+
+<p class=MsoNormal><img width=601 height=263
+src="Day%2022&amp;23_files/image009.png"></p>
+
+<p class=MsoNormal><img width=602 height=263
+src="Day%2022&amp;23_files/image010.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Click on apply and save</p>
+
+<p class=MsoNormal><img width=603 height=273
+src="Day%2022&amp;23_files/image011.png"></p>
+
+<p class=MsoNormal>Step4: ADDING CREDENTIALS </p>
+
+<p class=MsoNormal>Go to manage Jenkins, under security click on credentials</p>
+
+<p class=MsoNormal><img width=601 height=274
+src="Day%2022&amp;23_files/image012.png"></p>
+
+<p class=MsoNormal>We don’t have any saved credentials so add one</p>
+
+<p class=MsoNormal><img width=601 height=279
+src="Day%2022&amp;23_files/image013.png"></p>
+
+<p class=MsoNormal>Click on username and password</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image014.png"></p>
+
+<p class=MsoNormal>Give the docker username and password</p>
+
+<p class=MsoNormal>Id: docker_cred and click on create</p>
+
+<p class=MsoNormal><img width=601 height=279
+src="Day%2022&amp;23_files/image015.png"></p>
+
+<p class=MsoNormal>Step 5: build the application</p>
+
+<p class=MsoNormal><img width=602 height=210
+src="Day%2022&amp;23_files/image016.png"></p>
+
+<p class=MsoNormal>Step6: fixing the error</p>
+
+<p class=MsoNormal>It’s a syntax error , </p>
+
+<p class=MsoNormal><img width=601 height=251
+src="Day%2022&amp;23_files/image017.png"></p>
+
+<p class=MsoNormal>Build the application again</p>
+
+<p class=MsoNormal><img width=602 height=275
+src="Day%2022&amp;23_files/image018.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step7: open the docker hub and verify</p>
+
+<p class=MsoNormal><img width=602 height=261
+src="Day%2022&amp;23_files/image019.png"></p>
+
+<p class=MsoNormal>CREATING A SLAVE NODE:</p>
+
+<p class=MsoNormal>Node: A <b>Node</b> in Jenkins is a machine (physical or
+virtual) where Jenkins can execute build jobs.</p>
+
+<p class=MsoNormal>Slave Node: </p>
+
+<ul style='margin-top:0cm' type=disc>
+ <li class=MsoNormal>Executes build jobs.</li>
+ <li class=MsoNormal>Performs testing and deployment.</li>
+ <li class=MsoNormal>Reduces the workload on the controller.</li>
+</ul>
+
+<p class=MsoNormal>To create a slave node we need some tools and environment
+variables </p>
+
+<p class=MsoNormal>We also need connection between master and slave node ,
+which is obtained using ssh i.e private and public key</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step1: create a new ec2 instance , name it as slave</p>
+
+<p class=MsoNormal><img width=601 height=395
+src="Day%2022&amp;23_files/image020.png"></p>
+
+<p class=MsoNormal>Security group, add the already existing ones and launch
+instance</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image021.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step 2: in Jenkins, under manage Jenkins, click on nodes</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image022.png"></p>
+
+<p class=MsoNormal>Click on new node</p>
+
+<p class=MsoNormal><img width=602 height=227
+src="Day%2022&amp;23_files/image023.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step3: give the name and click on permanent agent and create</p>
+
+<p class=MsoNormal><img width=602 height=265
+src="Day%2022&amp;23_files/image024.png"></p>
+
+<p class=MsoNormal>Step4: give the label as slave1</p>
+
+<p class=MsoNormal><img width=603 height=259
+src="Day%2022&amp;23_files/image025.png"></p>
+
+<p class=MsoNormal>Step5: launch via ssh</p>
+
+<p class=MsoNormal><img width=603 height=95 src="Day%2022&amp;23_files/image026.png"></p>
+
+<p class=MsoNormal>Add credentials</p>
+
+<p class=MsoNormal><img width=601 height=276
+src="Day%2022&amp;23_files/image027.png"></p>
+
+<p class=MsoNormal>Select ssh username with private key and click next</p>
+
+<p class=MsoNormal><img width=602 height=288
+src="Day%2022&amp;23_files/image028.png"></p>
+
+<p class=MsoNormal>Give the username as ubuntu and paste the private key and
+click on create</p>
+
+<p class=MsoNormal><img width=603 height=277
+src="Day%2022&amp;23_files/image029.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Under credential click on ubuntu which you have just created</p>
+
+<p class=MsoNormal><img width=601 height=231
+src="Day%2022&amp;23_files/image030.png"></p>
+
+<p class=MsoNormal>Now host name </p>
+
+<p class=MsoNormal>Open new git bash and connect it with slave instance</p>
+
+<p class=MsoNormal>The private ip address is host </p>
+
+<p class=MsoNormal><img width=603 height=311
+src="Day%2022&amp;23_files/image031.png"></p>
+
+<p class=MsoNormal>Paste the private ip address under host</p>
+
+<p class=MsoNormal><img width=601 height=259
+src="Day%2022&amp;23_files/image032.png"></p>
+
+<p class=MsoNormal>Step6: change the host name to slave1</p>
+
+<p class=MsoNormal><img width=601 height=373
+src="Day%2022&amp;23_files/image033.png"></p>
+
+<p class=MsoNormal>Step7: give the remote root directory</p>
+
+<p class=MsoNormal>Here you need to give the home directory of slave</p>
+
+<p class=MsoNormal><img width=601 height=100
+src="Day%2022&amp;23_files/image034.png"></p>
+
+<p class=MsoNormal><img width=602 height=279
+src="Day%2022&amp;23_files/image035.png"></p>
+
+<p class=MsoNormal>Step8: give the availability and host key verification and
+click on save</p>
+
+<p class=MsoNormal><img width=603 height=275
+src="Day%2022&amp;23_files/image036.png"></p>
+
+<p class=MsoNormal><img width=601 height=284
+src="Day%2022&amp;23_files/image037.png"></p>
+
+<p class=MsoNormal>Step8: check the logs</p>
+
+<p class=MsoNormal>The connection is closed because right now the agent doesn’t
+have any work</p>
+
+<p class=MsoNormal><img width=601 height=199
+src="Day%2022&amp;23_files/image038.png"></p>
+
+<p class=MsoNormal><img width=603 height=150
+src="Day%2022&amp;23_files/image039.png"></p>
+
+<p class=MsoNormal>Step9: update the application and install docker</p>
+
+<p class=MsoNormal>Sudo apt update </p>
+
+<p class=MsoNormal>Sudo install docker.io -y</p>
+
+<p class=MsoNormal><img width=601 height=300
+src="Day%2022&amp;23_files/image040.png"></p>
+
+<p class=MsoNormal>Group docker and ubuntu</p>
+
+<p class=MsoNormal><img width=601 height=117
+src="Day%2022&amp;23_files/image041.png"></p>
+
+<p class=MsoNormal>Step10: go to plugins and add java plugin</p>
+
+<p class=MsoNormal><img width=602 height=249
+src="Day%2022&amp;23_files/image042.png"></p>
+
+<p class=MsoNormal><img width=603 height=203
+src="Day%2022&amp;23_files/image043.png"></p>
+
+<p class=MsoNormal>It is successfully installed</p>
+
+<p class=MsoNormal><img width=603 height=270
+src="Day%2022&amp;23_files/image044.png"></p>
+
+<p class=MsoNormal>Step11: in Jenkins, under manage Jenkins click on tools</p>
+
+<p class=MsoNormal><img width=603 height=260
+src="Day%2022&amp;23_files/image045.png"></p>
+
+<p class=MsoNormal>Add maven, give the name and version, then apply</p>
+
+<p class=MsoNormal><img width=601 height=249
+src="Day%2022&amp;23_files/image046.png"></p>
+
+<p class=MsoNormal>Add jdk and click on save</p>
+
+<p class=MsoNormal><img width=603 height=243
+src="Day%2022&amp;23_files/image047.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step12: configure the pipeline script</p>
+
+<p class=MsoNormal>Now we are not using built in agent</p>
+
+<p class=MsoNormal><img width=603 height=263
+src="Day%2022&amp;23_files/image048.png"></p>
+
+<p class=MsoNormal>We are using slave1 node</p>
+
+<p class=MsoNormal><img width=602 height=281 id="Picture 1"
+src="Day%2022&amp;23_files/image049.png"></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+</div>
+
+</body>
+
+</html>
