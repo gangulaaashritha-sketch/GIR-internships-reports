@@ -1,0 +1,348 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal><b>Name:</b> Gangula Aashritha</p>
+
+<p class=MsoNormal><b>Student Id:</b> STU-00039</p>
+
+<p class=MsoNormal><b><span style='font-size:13.0pt;line-height:120%'>DAY-26 </span></b></p>
+
+<p class=MsoNormal><b><span style='font-size:13.0pt;line-height:120%'>NEXUS</span></b></p>
+
+<p class=MsoNormal>Nexus Repository is an artifact repository manager used to
+store and manage software components and build artifacts.</p>
+
+<p class=MsoNormal>It stores JAR, WAR, Docker images and other packages. It
+also helps manage dependencies.</p>
+
+<p class=MsoNormal>Nexus can be integrated with Jenkins.</p>
+
+<p class=MsoNormal>Teams can use it to share build artifacts.</p>
+
+<p class=MsoNormal>Release and snapshot repositories can be used to store
+different versions of artifacts.</p>
+
+<p class=MsoNormal><b>STEPS:</b></p>
+
+<p class=MsoNormal>Step 1: Connect to the EC2 instance and moved to the /opt
+directory.</p>
+
+<p class=MsoNormal>We use opt when we are with some third party.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=247
+src="Day26_files/image001.png"></span></p>
+
+<p class=MsoNormal>Step 2: Download the Nexus archive.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=188
+src="Day26_files/image002.png"></span></p>
+
+<p class=MsoNormal>Step 3: Check whether the archive was downloaded.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=207
+src="Day26_files/image003.png"></span></p>
+
+<p class=MsoNormal>Step 4: Extract the downloaded .tar.gz package.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=210
+src="Day26_files/image004.png"></span></p>
+
+<p class=MsoNormal>Step 5: Rename the extracted directory to make it easier to
+access.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=185
+src="Day26_files/image005.png"></span></p>
+
+<p class=MsoNormal>Step 6: Create a dedicated service user, assign ownership,
+and configure Nexus to run as that user.<span lang=EN-US><img width=602
+height=138 src="Day26_files/image006.png"></span></p>
+
+<p class=MsoNormal>Step 7: Open the Nexus VM options file using sudo nano
+/opt/nexus/bin/nexus.vmoptions.</p>
+
+<p class=MsoNormal>Update the contents as shown in the screenshot.</p>
+
+<p class=MsoNormal>Press Ctrl+O and Enter to save the changes.</p>
+
+<p class=MsoNormal>Press Ctrl+X to exit the editor.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=491
+src="Day26_files/image007.png"></span></p>
+
+<p class=MsoNormal>Step 8: Create the Nexus service file.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=71
+src="Day26_files/image008.png"></span></p>
+
+<p class=MsoNormal>Step 9: Save the service file using the following keys:</p>
+
+<p class=MsoNormal>Press Ctrl+O  to save</p>
+
+<p class=MsoNormal>Ctrl+X to exit.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=287
+src="Day26_files/image009.png"></span></p>
+
+<p class=MsoNormal>Step 10: Reload system, enable and start Nexus, and check
+its status. The service shows active (running).</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=359
+src="Day26_files/image010.png"></span></p>
+
+<p class=MsoNormal>Step 11: Open the Nexus login page in the browser.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=320
+src="Day26_files/image011.png"></span></p>
+
+<p class=MsoNormal>Step 12: For the first login, Enter the admin username and
+used the generated password from the server.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=283
+src="Day26_files/image012.png"></span></p>
+
+<p class=MsoNormal>Step 13: Set a new password for the admin account.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=91
+src="Day26_files/image013.png"></span></p>
+
+<p class=MsoNormal>Step 14: Select the anonymous access option shown in the
+setup screen and open Browse.</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=301
+src="Day26_files/image014.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=284
+src="Day26_files/image015.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=274
+src="Day26_files/image016.png"></span></p>
+
+<p class=MsoNormal>Step 15: In Browse, check the maven-releases and
+maven-snapshots repositories.</p>
+
+<p class=MsoNormal>Next, Prepare the Maven distributionManagement configuration
+for both repositories and enter the Nexus server address.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=303
+src="Day26_files/image017.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=304
+src="Day26_files/image018.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=94
+src="Day26_files/image019.png"></span></p>
+
+<p class=MsoNormal>Step 16: Update the project’s pom.xml file with the
+repository details.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=622
+src="Day26_files/image020.png"></span></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step 17: Prepare the Maven settings.xml file with the
+matching server IDs and credentials.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=277
+src="Day26_files/image021.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=277
+src="Day26_files/image022.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=45
+src="Day26_files/image023.png"></span></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step 18: Check the saved Maven settings on the server.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=399
+src="Day26_files/image024.png"></span></p>
+
+<p class=MsoNormal>Step 19: Run the Maven clean deploy command to build and
+deploy the project.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=411
+src="Day26_files/image025.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=527
+src="Day26_files/image026.png"></span></p>
+
+<p class=MsoNormal>Step 20: The terminal shows BUILD SUCCESS, the check the
+deployed version in the maven releases repository.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=421
+src="Day26_files/image027.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=277
+src="Day26_files/image028.png"></span></p>
+
+<p class=MsoNormal><b><span style='font-size:13.0pt;line-height:120%'>TASK:</span></b></p>
+
+<p class=MsoNormal><b><span style='font-size:13.0pt;line-height:120%'>NEXUS IMPLEMENTATION
+USING JENKINS</span></b></p>
+
+<p class=MsoNormal>Step 1: Connect to the EC2 instance and check the Jenkins
+service status.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=309
+src="Day26_files/image029.png"></span></p>
+
+<p class=MsoNormal>Step 2: Open Jenkins using the instance IP address and port
+number, then log in.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=293
+src="Day26_files/image030.png"></span></p>
+
+<p class=MsoNormal>Step 3: Create a new pipeline job and enter its name.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=277
+src="Day26_files/image031.png"></span></p>
+
+<p class=MsoNormal>Step 4: Add the Nexus credentials to Jenkins.</p>
+
+<p class=MsoNormal>Under Manage Jenkins, then open Credentials.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=279
+src="Day26_files/image032.png"></span></p>
+
+<p class=MsoNormal>Click on Add Credentials.<span lang=EN-US><img width=603
+height=279 src="Day26_files/image033.png"></span></p>
+
+<p class=MsoNormal>Select Username with password option.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=278
+src="Day26_files/image034.png"></span></p>
+
+<p class=MsoNormal>Enter the username and password and save the credentials.<span
+lang=EN-US><img width=603 height=280 src="Day26_files/image035.png"></span></p>
+
+<p class=MsoNormal>Step 5: Configure the required tools.</p>
+
+<p class=MsoNormal>Under Manage Jenkins, Open Tools and check the JDK and Maven
+configurations.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=279
+src="Day26_files/image036.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=285
+src="Day26_files/image037.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=242
+src="Day26_files/image038.png"></span></p>
+
+<p class=MsoNormal>Once we check for the correct versions, click on save.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=302
+src="Day26_files/image039.png"></span></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Step 6: Enter the pipeline script. It includes checkout,
+build, and deployment to Nexus using the saved credentials.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=280
+src="Day26_files/image040.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=601 height=261
+src="Day26_files/image041.png"></span></p>
+
+<p class=MsoNormal><span lang=EN-US><img width=602 height=265
+src="Day26_files/image042.png"></span></p>
+
+<p class=MsoNormal>Step 7: Then click Apply and Save.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=292
+src="Day26_files/image043.png"></span></p>
+
+<p class=MsoNormal>Step 8: Click Build Now to run the pipeline.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=263
+src="Day26_files/image044.png"></span></p>
+
+<p class=MsoNormal>Step 9: Check the Stage View to see the status of each
+stage.</p>
+
+<p class=MsoNormal><span lang=EN-US><img width=603 height=301 id="Picture 1"
+src="Day26_files/image045.png"></span></p>
+
+</div>
+
+</body>
+
+</html>
