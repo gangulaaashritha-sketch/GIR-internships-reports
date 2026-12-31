@@ -1,0 +1,202 @@
+<html>
+
+<head>
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
+<meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	line-height:120%;
+	font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-size:12.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:115%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+div.WordSection1
+	{page:WordSection1;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-IN style='word-wrap:break-word'>
+
+<div class=WordSection1>
+
+<p class=MsoNormal>Name: Gangula Aashritha</p>
+
+<p class=MsoNormal>Student Id: STU-00039</p>
+
+<p class=MsoNormal><b>DAY-27</b></p>
+
+<p class=MsoNormal><b>LAMBDA SERVICE</b></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>AWS Lambda is a serverless
+computing service.</p>
+
+<p class=MsoNormal style='page-break-after:avoid'>It is used to run small tasks
+instead of using an EC2 instance. We add the code and get the output without
+managing a server.</p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Idempotency means doing the
+same operation many times still gives the same result.</p>
+
+<p class=MsoNormal style='page-break-after:avoid'><b>STEPS:</b></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 1: Open the AWS console,
+search for Lambda and click on it.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=562 height=277
+src="Day27_files/image001.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 2: Click on Create Event
+Function.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=561 height=242
+src="Day27_files/image002.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 3: Select Author from
+scratch, enter the function name as demo-lambda and keep AWS-managed runtimes.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=513 height=251
+src="Day27_files/image003.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 4: Select Python 3.15 as
+the runtime.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=512 height=255
+src="Day27_files/image004.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 5: Click on Additional
+settings.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=513 height=247
+src="Day27_files/image005.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 6: Click on Create Event
+Function.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=553 height=252
+src="Day27_files/image006.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 7: In the code source,
+add a print statement to print hello!!.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=551 height=274
+src="Day27_files/image007.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 8: Click on Deploy.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=551 height=250
+src="Day27_files/image008.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 9: Wait for the function
+to update.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=583 height=257
+src="Day27_files/image009.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 10: After the update is
+successful, click on the Test tab.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=583 height=267
+src="Day27_files/image010.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 11: Select Create new
+event and enter the event name as demo-test.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=583 height=251
+src="Day27_files/image011.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 12: Keep the event
+sharing as Private and check the Event JSON.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=549 height=252
+src="Day27_files/image012.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 13: Click on Save.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=549 height=272
+src="Day27_files/image013.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 14: Click on Test.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=550 height=253
+src="Day27_files/image014.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 15: Check that the
+execution succeeded and click on Details.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=568 height=240
+src="Day27_files/image015.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 16: Check the response.
+It shows status code 200 and Hello from Lambda!</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=568 height=279
+src="Day27_files/image016.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 17: In Log output, check
+that hello!! is printed.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=569 height=257
+src="Day27_files/image017.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 18: Click on
+Configuration.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=524 height=255
+src="Day27_files/image018.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 19: Open Function URL
+and click on Edit.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=524 height=261
+src="Day27_files/image019.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 20: Select the Auth type
+as NONE. This makes the URL public.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=524 height=260
+src="Day27_files/image020.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 21: Click on Save.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=515 height=275
+src="Day27_files/image021.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 22: Copy the Function
+URL.</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=515 height=245
+src="Day27_files/image022.png"></p>
+
+<p class=MsoNormal style='page-break-after:avoid'>Step 23: Paste the URL in the
+browser and check the output: Hello from Lambda!</p>
+
+<p class=MsoNormal style='line-height:normal'><img width=515 height=255
+id="Picture 1" src="Day27_files/image023.png"></p>
+
+</div>
+
+</body>
+
+</html>
